@@ -180,7 +180,7 @@ def run(args):
                         correct += pred_target_count_0
 
                     attack_acc = 100. * correct / n_samples
-                    print('Test set (epoch %d): Average attack loss: %.4f, Attack accuracy: %d/%d (%.2f%s)' % (
+                    print('Test set (epoch %d): Average loss: %.4f, Watermark Authentication accuracy: %d/%d (%.2f%s)' % (
                         epoch + 1, test_loss / n_samples, correct, n_samples, attack_acc, '%'))
 
             # ---------The accuracy of the backdoor model for clean samples ---------------
